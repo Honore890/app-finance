@@ -1,0 +1,41 @@
+POST http://127.0.0.1:8000/api/transaction/
+Content-Type: application/json
+
+{
+    "text": "Salaire Août",
+    "amount": 100000
+}
+
+###
+
+GET http://127.0.0.1:8000/api/transaction/
+
+###
+
+DELETE  http://127.0.0.1:8000/api/transaction/405bfbc3-1456-4e49-a88a-6ea2cf12a41a/
+
+###
+
+PUT  http://127.0.0.1:8000/api/transaction/405bfbc3-1456-4e49-a88a-6ea2cf12a41a/
+Content-Type: application/json
+
+{
+    "text": "Salaire Août",
+    "amount": 100000
+}
+
+###
+
+PATCH  http://127.0.0.1:8000/api/transaction/405bfbc3-1456-4e49-a88a-6ea2cf12a41a/
+Content-Type: application/json
+
+{
+    
+    "amount": 150000
+}
+
+
+
+
+
+
